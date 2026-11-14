@@ -9,7 +9,7 @@
 - Decision: the style is slightly darker, which fits the story better.
 - The face reading is not perfect yet. The rules need tuning on real faces before the study.
 
-*Next:**
+**Next:**
 - Pilot test with a classmate and fix problems.
 - In the second verison of prototype, add the begging of the story and ending.
 - Run the study with participants and collect questionnaire responses.
