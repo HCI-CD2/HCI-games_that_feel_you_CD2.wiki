@@ -11,3 +11,5 @@
 **Next steps:**
 - Add the webcam face reading and connect it to the game.
 - Change the visual style of the game to make it a bit darker.
+
+*Written with the help of Perplexity*
